@@ -1,0 +1,15 @@
+# 数据库连接配置
+#
+# 本文件为配置模板：复制为 db.properties 后按本地环境填写。
+# db.properties 本身不纳入版本管理（见 .gitignore），避免数据库口令进入仓库。
+#
+#   cp src/DBUtil/db.properties.example src/DBUtil/db.properties
+#
+# 注意：db.properties 需随项目部署到 classpath 的 DBUtil 包下。
+
+user=root
+pwd=在此填写你的数据库密码
+url=jdbc:mysql://localhost:3306/db_parking?autoReconnect=true&useUnicode=true&characterEncoding=utf8&serverTimezone=GMT%2B8
+
+# MySQL 5.x 用 com.mysql.jdbc.Driver；MySQL 8.x 需改用 com.mysql.cj.jdbc.Driver
+driver=com.mysql.cj.jdbc.Driver

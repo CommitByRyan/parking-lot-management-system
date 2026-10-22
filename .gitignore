@@ -1,0 +1,50 @@
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.vscode/
+
+# Build files
+build/
+out/
+target/
+bin/
+classes/
+dist/
+
+# Dependency directories
+lib/
+libs/
+*.jar
+*.war
+*.ear
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Database files
+*.db
+*.sqlite
+
+# Temporary files
+*.tmp
+*.temp
+
+# System files
+*.swp
+*.swo
+
+# 特定于您的项目
+Group5-240706-停车场_IDEA源码/
+Group5-240706-停车场_MySQL代码/
+
+# 本地数据库配置（含账号密码，不入库；模板见 db.properties.example）
+src/DBUtil/db.properties
